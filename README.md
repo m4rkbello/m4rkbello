@@ -12,9 +12,16 @@
 
 <br/>
 
+<a href="https://markbello.tech/">
+<img src="https://img.shields.io/badge/PORTFOLIO-MARKBELLO.TECH-000000?style=for-the-badge&logo=vercel&logoColor=00FF00"/>
+</a>
 <a href="https://github.com/m4rkbello">
 <img src="https://img.shields.io/badge/GITHUB-M4RKBELLO-000000?style=for-the-badge&logo=github&logoColor=00FF00"/>
 </a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-AVAILABLE_FOR_SCALABLE_WEB_%26_AI_PROJECTS-000000?style=flat-square&logo=statuspage&logoColor=00FF00"/>
 
 <br/><br/>
 
@@ -30,7 +37,9 @@
 ```text
 ┌────────────────────────────────────────────────────────────┐
 │                                                            │
-│  USER          : M4RKBELLO                                 │
+│  USER          : M4RKBELLO (Mark Bello)                    │
+│  WEBSITE       : [https://markbello.tech](https://markbello.tech)                    │
+│  STATUS        : AVAILABLE FOR SCALABLE WEB & AI PROJECTS  │
 │  BACKGROUND    : SOFTWARE ENGINEERING                      │
 │  TRANSITION    : AI SYSTEMS ENGINEERING                    │
 │  SPECIALIZATION: AGENTIC AI & MCP                          │
@@ -43,7 +52,7 @@
 └────────────────────────────────────────────────────────────┘
 ```
 
-> Software engineer transitioning toward AI Systems Engineering. Exploring Model Context Protocol, autonomous AI agents, agentic workflows, machine learning, intelligent hardware, and Internet of Things. Combining software engineering with intelligent systems to build practical solutions for real-world problems.
+> Software engineer moving into AI Systems Engineering: Model Context Protocol, autonomous AI agents, agentic workflows, machine learning, and intelligent hardware, combined into practical solutions for real-world problems.
 
 ---
 
@@ -206,6 +215,7 @@
 <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Remix-000000?style=for-the-badge&logo=remix&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Mantine-000000?style=for-the-badge&logo=mantine&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/DaisyUI-000000?style=for-the-badge&logo=daisyui&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Material_UI-000000?style=for-the-badge&logo=mui&logoColor=00FF00"/>
@@ -215,36 +225,67 @@
 
 </div>
 
-### Backend & Application Development
+### State & Data Fetching
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Redux_Toolkit-000000?style=for-the-badge&logo=redux&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/Zustand-000000?style=for-the-badge&logo=react&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/TanStack_Query-000000?style=for-the-badge&logo=reactquery&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/Axios-000000?style=for-the-badge&logo=axios&logoColor=00FF00"/>
+
+</div>
+
+### Backend & Mobile
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/Laravel-000000?style=for-the-badge&logo=laravel&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/Bun.js-000000?style=for-the-badge&logo=bun&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/Elysia.js-000000?style=for-the-badge&logo=elysia&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Django-000000?style=for-the-badge&logo=django&logoColor=00FF00"/>
-<img src="https://img.shields.io/badge/React_Native-000000?style=for-the-badge&logo=react&logoColor=00FF00"/>
-<img src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/RESTful_APIs-000000?style=for-the-badge&logo=openapiinitiative&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/React_Native_CLI-000000?style=for-the-badge&logo=react&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/React_Native_Expo-000000?style=for-the-badge&logo=expo&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=00FF00"/>
 
 </div>
 
 ---
 
-## `07 / DATABASE & INFRASTRUCTURE`
+## `07 / DATABASE, INFRASTRUCTURE & DEPLOYMENT`
+
+### Databases & Cloud
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=00FF00"/>
-
 <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=00FF00"/>
-
 <img src="https://img.shields.io/badge/Redis-000000?style=for-the-badge&logo=redis&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/Upstash_(Redis)-000000?style=for-the-badge&logo=upstash&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=00FF00"/>
+
+</div>
+
+### Tools & Deployment
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/Netlify-000000?style=for-the-badge&logo=netlify&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/Hostinger-000000?style=for-the-badge&logo=hostinger&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/cPanel-000000?style=for-the-badge&logo=cpanel&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/Postman-000000?style=for-the-badge&logo=postman&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/Swagger-000000?style=for-the-badge&logo=swagger&logoColor=00FF00"/>
 
 </div>
 
@@ -254,26 +295,12 @@
 
 **Security Research · Penetration Testing · Vulnerability Assessment**
 
-
-
-
-
-
-
-
-
 <div align="center">
 
 <img src="https://img.shields.io/badge/Burp_Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Hydra-000000?style=for-the-badge&logo=kalilinux&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=00FF00"/>
-
-
-
-
-
-
 
 </div>
 
@@ -292,21 +319,10 @@
 
 <div align="center">
 
-
-
-
-
-
 <img src="https://img.shields.io/badge/FL_Studio-000000?style=for-the-badge&logo=flstudio&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Adobe_Photoshop-000000?style=for-the-badge&logo=adobephotoshop&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/Adobe_Illustrator-000000?style=for-the-badge&logo=adobeillustrator&logoColor=00FF00"/>
-
-
-
-
-
-
 
 </div>
 
@@ -314,7 +330,52 @@
 
 ---
 
-## `10 / GITHUB ANALYTICS`
+## `10 / FEATURED PROJECTS`
+
+| Project | Category | Description | Tech Stack |
+| :--- | :--- | :--- | :--- |
+| **TremorPH** | Mobile App | Real-time Philippine earthquake monitoring mobile application powered by Supabase Realtime and Google OAuth authentication. | `React Native` `Expo` `Supabase` `OAuth` |
+| **Centsible (centsibleph)** | Mobile FinTech | Cross-platform personal expense tracker engineered for fast daily logging and clear budget views. | `React Native` `Expo Router` `NativeWind` `TypeScript` |
+| **SafeSearch** | Mobile App | Mobile app integrating real-time location and SMS alerts using Firebase, Google Geolocation, and SKYSMS API. | `React Native` `Expo` `NativeWind` `Firebase` `Google Geolocation` `SKYSMS API` |
+| **PangutanAI** | Web App / AI | AI chat application powered by Google Gemini. | `React` `TailwindCSS` `Google Gemini` |
+| **Loronix Ricemill Management System (LoRMS)** | Web System | Streamlines rice mill operations including inventory tracking, production scheduling, and employee management with real-time updates on a LAN. | `React` `Vite` `TailwindCSS` `MantineJS` `Laravel API` `MySQL` `LAN Hosting` |
+| **DTRMS + QR** | Web App | Daily Time Records Monitoring System that tracks employee attendance and payroll with QR code support. | `React` `Vite` `TailwindCSS` `DaisyUI` `Axios` `Redux` `Laravel` `MySQL` `cPanel` |
+| **Wishtahan** | Web App | Full-stack React web app with an Upstash-backed API, deployed on Render. | `React` `Lucide React` `React Hot Toast` `Axios` `DaisyUI` `Upstash` `CORS` `Dotenv` |
+| **Philippine Address Selector** | Web App | Address picker with cascading dropdowns for regions, provinces, cities/municipalities, and barangays. | `React` `Vite` `JavaScript` `HTML` `CSS` |
+| **Bio System HUD Portfolio** | Web App | Futuristic portfolio with an interactive heads-up display (HUD) design. | `React` `Vite` `TailwindCSS` `Framer Motion` `GSAP` |
+| **Modern 3D Portfolio** | Web App | 3D portfolio website with a modern design and curated color scheme. | `HTML` `CSS` `JavaScript` |
+| **SWELDO** | Web App | Salary calculator that computes daily, weekly, and monthly pay from an hourly rate and working hours. | `React` `Vite` `TailwindCSS` `Lucide Icons` |
+| **ChatGPT Clone UI** | Web App | Responsive clone of the ChatGPT interface. | `React` `TailwindCSS` |
+| **Redux State Management CRUD** | Web App | CRUD application demonstrating Redux state management with Redux Thunk and React Router. | `React` `React Router` `React Redux` `Redux Thunk` `React Icons` |
+| **Parallax Effect** | Web App | Interactive design experiment showcasing parallax scrolling effects. | `React` `TypeScript` `Tailwind CSS` `Vite` `Zustand` |
+| **My Heart Went Nice** | Web App | Interactive animation project merging two photos into one heart shape. | `React` `Vite` `TailwindCSS` `Framer Motion` `GSAP` |
+| **Madonna** | Web App | Scroll-driven gallery displaying images and flowers as you scroll down the page. | `React` `Vite` `TailwindCSS` `Framer Motion` |
+
+---
+
+## `11 / EXPERIENCE & CAREER TIMELINE`
+
+### Senior Full-Stack Web & Mobile Developer
+**Advanced Infinit Technology Solutions Inc. / InfinIT Solutions** · `Jun 2023 – Present`
+- Architects and maintains institutional SIMS, LMS, student billing ledgers, grading sheets, clearance workflows, and related platforms.
+- Focuses on maintaining and securing confidential school information and building software that handles sensitive data with strong security measures.
+
+### OJT Intern, Web Developer
+**SPLACE** · `Feb 2023 – May 2023`
+- Maintained and developed a Lead Verifying System for customer service across both frontend and backend while handling sensitive data securely.
+
+### Print Media & Graphic Designer (Working Student)
+**TCentro Studio Montevista, Printing Shop and Services** · `Jun 2018 – Sep 2021`
+- Handled layout design and end-to-end production of tarpaulins, business cards, wedding invitations, stickers, and PVC ID cards.
+- Managed photo retouching, colorizing, restoration, and ID/passport photo formatting alongside customer service.
+
+### Encoder & Graphic Designer (WIP Intern)
+**Davao del Norte Electric Cooperative, Inc. (DANECO)** · `Feb 2018 – Apr 2018`
+- Completed a work immersion focused on administrative and customer support: paperwork, accurate data encoding, graphic design materials, and front-line service for consumers.
+
+---
+
+## `12 / GITHUB ANALYTICS`
 
 <div align="center">
 
@@ -342,7 +403,7 @@
 
 ---
 
-## `11 / CURRENT ENGINEERING DIRECTION`
+## `13 / CURRENT ENGINEERING DIRECTION`
 
 ```text
 [01] EXPLORE      -> ARTIFICIAL INTELLIGENCE
@@ -357,7 +418,6 @@
 
 Building intelligent systems that can reason, use tools, collaborate, learn from data, and interact with the physical world.
 
-
 ---
 
 <div align="center">
@@ -365,10 +425,6 @@ Building intelligent systems that can reason, use tools, collaborate, learn from
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=00FF00&center=true&vCenter=true&width=750&lines=LEARN.+BUILD.+INNOVATE.;FROM+SOFTWARE+TO+INTELLIGENT+SYSTEMS.;FROM+AI+AGENTS+TO+REAL+WORLD+HARDWARE.;THE+FUTURE+IS+INTELLIGENT."/>
 
 <br/><br/>
-
-<div align="center">
-
-<br />
 
 ### "You don't need to be perfect. You just need to be better than yesterday."
 
@@ -378,8 +434,7 @@ FULL-STACK SOFTWARE ENGINEER → ASPIRING AI ENGINEER
 
 <br />
 
-Building on my experience in Full-Stack Software Engineering,  
-I'm now expanding my expertise and focusing on the next frontier of technology:
+Expanding from full-stack engineering into the next frontier of technology:
 
 **AI ENGINEERING · AI AUTOMATION · AGENTIC WORKFLOWS · MCP · MACHINE LEARNING · AIoT**
 
@@ -389,14 +444,10 @@ I'm now expanding my expertise and focusing on the next frontier of technology:
 
 <br />
 
-<a href="https://github.com/m4rkbello">
-  EXPLORE MY GITHUB
-</a>
+<a href="https://markbello.tech/">VISIT MY PORTFOLIO</a> · <a href="https://github.com/m4rkbello">EXPLORE MY GITHUB</a>
 
 <br /><br />
 
 <sub>LEARN · BUILD · AUTOMATE · INNOVATE</sub>
-
-</div>
 
 </div>
