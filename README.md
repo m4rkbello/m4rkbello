@@ -387,21 +387,25 @@
 <div align="center">
 
 <a href="https://github.com/m4rkbello">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=m4rkbello&show_icons=true&include_all_commits=true&bg_color=070B09CC&title_color=00FF00&text_color=E6EDF3&icon_color=00FF00&border_color=00FF0055&border_radius=14"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=m4rkbello&show_icons=true&include_all_commits=true&bg_color=070B09&title_color=00FF00&text_color=E6EDF3&icon_color=00FF00&border_color=00FF00&border_radius=12" alt="GitHub Stats" />
 </a>
 <a href="https://github.com/m4rkbello">
-  <img height="165" src="https://streak-stats.demolab.com?user=m4rkbello&background=070B09CC&border=00FF0055&ring=00FF00&fire=00FF00&currStreakLabel=00FF00&currStreakNum=E6EDF3&sideNums=00FF00&sideLabels=E6EDF3&dates=8B949E&border_radius=14"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=m4rkbello&background=070B09&border=00FF00&ring=00FF00&fire=00FF00&currStreakLabel=00FF00&currStreakNum=E6EDF3&sideNums=00FF00&sideLabels=E6EDF3&dates=8B949E&border_radius=12" alt="GitHub Streak" />
 </a>
 
 <br/><br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=m4rkbello&bg_color=070B09CC&color=00FF00&line=00FF00&point=FFFFFF&area=true&area_color=00FF00&border_color=00FF0055&radius=14"/>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=m4rkbello&bg_color=070B09&color=00FF00&line=00FF00&point=FFFFFF&area=true&area_color=00FF00&hide_border=true" alt="GitHub Activity Graph" />
 
 <br/><br/>
 
-<img width="95%" src="https://ghchart.rshah.org/00FF00/m4rkbello"/>
+<img width="95%" src="https://ghchart.rshah.org/00FF00/m4rkbello" alt="GitHub Contribution Chart" />
 
 <br/><br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m4rkbello&layout=compact&bg_color=070B09&title_color=00FF00&text_color=E6EDF3&border_color=00FF00&border_radius=12" alt="Top Languages" />
+
+</div>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m4rkbello&layout=compact&bg_color=070B09CC&title_color=00FF00&text_color=E6EDF3&border_color=00FF0055&border_radius=14"/>
 
