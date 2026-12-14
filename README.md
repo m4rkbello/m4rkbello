@@ -40,7 +40,7 @@
 ## `01 / SYSTEM PROFILE`
 
 <div align="center">
-  <img src="./assets/profile-card.svg" width="100%" alt="M4RKBELLO Glassmorphic System Profile" />
+  <img src="./assets/markbello_logo.png" width="100%" alt="M4RKBELLO Glassmorphic System Profile" />
 </div>
 
 <br/>
