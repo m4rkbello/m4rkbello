@@ -332,26 +332,143 @@
 
 ## `10 / FEATURED PROJECTS`
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">PangutanAI</h3>
+      <p align="center">
+        <img src="./assets/pangutanai.png" alt="PangutanAI" width="100%" />
+      </p>
+      <p>AI chat app powered by Google Gemini, built with React and TailwindCSS.</p>
+      <p><code>React</code> <code>TailwindCSS</code> <code>Google Gemini</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">SafeSearch</h3>
+      <p align="center">
+        <img src="./assets/safesearch.png" alt="SafeSearch" width="100%" />
+      </p>
+      <p>Mobile app built with React Native and Expo, using Google Firebase, Google Geolocation, and the SKYSMS API.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>NativeWind</code> <code>Firebase</code> <code>SKYSMS API</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">DTRMS + QR</h3>
+      <p align="center">
+        <img src="./assets/dtrms.png" alt="DTRMS + QR" width="100%" />
+      </p>
+      <p>Daily Time Records Monitoring System that tracks employee attendance and payroll with QR code support.</p>
+      <p><code>React</code> <code>Vite</code> <code>TailwindCSS</code> <code>DaisyUI</code> <code>Redux</code> <code>Laravel</code> <code>MySQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Philippine Address Selector</h3>
+      <p align="center">
+        <img src="./assets/ph-address-selector.png" alt="Philippine Address Selector" width="100%" />
+      </p>
+      <p>Address picker with cascading dropdowns for regions, provinces, cities/municipalities, and barangays.</p>
+      <p><code>React</code> <code>Vite</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Philippine Address Package (npm)</h3>
+      <p align="center">
+        <img src="./assets/ph-address-package.png" alt="Philippine Address Package" width="100%" />
+      </p>
+      <p>Open-source npm package providing JSON datasets and TypeScript definitions for Philippine regions, provinces, municipalities, barangays, and zip codes.</p>
+      <p><code>TypeScript</code> <code>JavaScript</code> <code>JSON</code> <code>npm</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Bio System HUD Portfolio</h3>
+      <p align="center">
+        <img src="./assets/markbellohudtheme.png" alt="Bio System HUD Portfolio" width="100%" />
+      </p>
+      <p>Futuristic portfolio with a heads-up display (HUD) design for an immersive, interactive experience.</p>
+      <p><code>React</code> <code>Vite</code> <code>TailwindCSS</code> <code>Framer Motion</code> <code>GSAP</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Modern 3D Portfolio</h3>
+      <p align="center">
+        <img src="./assets/markbello3dportfolio.png" alt="Modern 3D Portfolio" width="100%" />
+      </p>
+      <p>A 3D portfolio website with a modern design and curated color scheme.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Minimalist Portfolio</h3>
+      <p align="center">
+        <img src="./assets/markbellominimalistportfolio.png" alt="Minimalist Portfolio" width="100%" />
+      </p>
+      <p>Clean, minimalist developer portfolio focused on fast navigation and typography.</p>
+      <p><code>React</code> <code>TailwindCSS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">SWELDO</h3>
+      <p align="center">
+        <img src="./assets/sweldo.png" alt="SWELDO" width="100%" />
+      </p>
+      <p>Salary calculator that computes daily, weekly, and monthly pay from an hourly rate and working hours.</p>
+      <p><code>React</code> <code>Vite</code> <code>TailwindCSS</code> <code>Lucide Icons</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">ChatGPT Clone UI</h3>
+      <p align="center">
+        <img src="./assets/markbellochatgptcloneui.png" alt="ChatGPT Clone UI" width="100%" />
+      </p>
+      <p>Clone of the ChatGPT interface with a modern design and responsive layout.</p>
+      <p><code>React</code> <code>TailwindCSS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Redux State Management CRUD</h3>
+      <p align="center">
+        <img src="./assets/markbelloredux.png" alt="Redux State Management CRUD" width="100%" />
+      </p>
+      <p>CRUD application demonstrating Redux state management with Redux Thunk and React Router.</p>
+      <p><code>React</code> <code>React Router</code> <code>React Redux</code> <code>Redux Thunk</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Parallax Effect</h3>
+      <p align="center">
+        <img src="./assets/markbelloparallaxeffect.png" alt="Parallax Effect" width="100%" />
+      </p>
+      <p>Interactive design experiment showcasing parallax scrolling effects.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Vite</code> <code>Zustand</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">My Heart Went Nice</h3>
+      <p align="center">
+        <img src="./assets/myheartwentnice.png" alt="My Heart Went Nice" width="100%" />
+      </p>
+      <p>Interactive animation project that merges two photos into one heart shape.</p>
+      <p><code>React</code> <code>Vite</code> <code>TailwindCSS</code> <code>Framer Motion</code> <code>GSAP</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Madonna</h3>
+      <p align="center">
+        <img src="./assets/madonna.png" alt="Madonna" width="100%" />
+      </p>
+      <p>Scroll-driven gallery that displays images and flowers as you scroll down the page.</p>
+      <p><code>React</code> <code>Vite</code> <code>TailwindCSS</code> <code>Framer Motion</code></p>
+    </td>
+  </tr>
+</table>
+
+### More Projects & Systems
+
 | Project | Category | Description | Tech Stack |
 | :--- | :--- | :--- | :--- |
 | **TremorPH** | Mobile App | Real-time Philippine earthquake monitoring mobile application powered by Supabase Realtime and Google OAuth authentication. | `React Native` `Expo` `Supabase` `OAuth` |
 | **Centsible (centsibleph)** | Mobile FinTech | Cross-platform personal expense tracker engineered for fast daily logging and clear budget views. | `React Native` `Expo Router` `NativeWind` `TypeScript` |
-| **SafeSearch** | Mobile App | Mobile app integrating real-time location and SMS alerts using Firebase, Google Geolocation, and SKYSMS API. | `React Native` `Expo` `NativeWind` `Firebase` `Google Geolocation` `SKYSMS API` |
-| **PangutanAI** | Web App / AI | AI chat application powered by Google Gemini. | `React` `TailwindCSS` `Google Gemini` |
 | **Loronix Ricemill Management System (LoRMS)** | Web System | Streamlines rice mill operations including inventory tracking, production scheduling, and employee management with real-time updates on a LAN. | `React` `Vite` `TailwindCSS` `MantineJS` `Laravel API` `MySQL` `LAN Hosting` |
-| **DTRMS + QR** | Web App | Daily Time Records Monitoring System that tracks employee attendance and payroll with QR code support. | `React` `Vite` `TailwindCSS` `DaisyUI` `Axios` `Redux` `Laravel` `MySQL` `cPanel` |
 | **Wishtahan** | Web App | Full-stack React web app with an Upstash-backed API, deployed on Render. | `React` `Lucide React` `React Hot Toast` `Axios` `DaisyUI` `Upstash` `CORS` `Dotenv` |
-| **Philippine Address Selector** | Web App | Address picker with cascading dropdowns for regions, provinces, cities/municipalities, and barangays. | `React` `Vite` `JavaScript` `HTML` `CSS` |
-| **Bio System HUD Portfolio** | Web App | Futuristic portfolio with an interactive heads-up display (HUD) design. | `React` `Vite` `TailwindCSS` `Framer Motion` `GSAP` |
-| **Modern 3D Portfolio** | Web App | 3D portfolio website with a modern design and curated color scheme. | `HTML` `CSS` `JavaScript` |
-| **SWELDO** | Web App | Salary calculator that computes daily, weekly, and monthly pay from an hourly rate and working hours. | `React` `Vite` `TailwindCSS` `Lucide Icons` |
-| **ChatGPT Clone UI** | Web App | Responsive clone of the ChatGPT interface. | `React` `TailwindCSS` |
-| **Redux State Management CRUD** | Web App | CRUD application demonstrating Redux state management with Redux Thunk and React Router. | `React` `React Router` `React Redux` `Redux Thunk` `React Icons` |
-| **Parallax Effect** | Web App | Interactive design experiment showcasing parallax scrolling effects. | `React` `TypeScript` `Tailwind CSS` `Vite` `Zustand` |
-| **My Heart Went Nice** | Web App | Interactive animation project merging two photos into one heart shape. | `React` `Vite` `TailwindCSS` `Framer Motion` `GSAP` |
-| **Madonna** | Web App | Scroll-driven gallery displaying images and flowers as you scroll down the page. | `React` `Vite` `TailwindCSS` `Framer Motion` |
-
----
 
 ## `11 / EXPERIENCE & CAREER TIMELINE`
 
