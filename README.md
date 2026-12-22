@@ -39,12 +39,6 @@
 
 ## `01 / SYSTEM PROFILE`
 
-<div align="center">
-  <img src="./assets/markbello_logo.png" width="100%" alt="M4RKBELLO Glassmorphic System Profile" />
-</div>
-
-<br/>
-
 > Software engineer moving into AI Systems Engineering: Model Context Protocol, autonomous AI agents, agentic workflows, machine learning, and intelligent hardware, combined into practical solutions for real-world problems.
 
 ---
